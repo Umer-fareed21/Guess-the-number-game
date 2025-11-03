@@ -68,6 +68,17 @@
     background-color: blue;
     border: 2px solid white;
     border-radius: 15px;
+    transition: .3s;
+}
+
+.levels ul li a:hover {
+    background-color: white;
+    color: blue;
+}
+
+.levels ul li a:active {
+    background-color: white;
+    color: blue;
 }
 
 .rules {
